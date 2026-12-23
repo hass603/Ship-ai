@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Ship AI</title>
+<style>body{margin:0;background:#000;color:#fff;font-family:Arial;text-align:center}header{display:flex;justify-content:space-between;padding:20px}.logo{font-size:28px;font-weight:900}.logo span{color:#3b82f6}.btn{background:#2563eb;padding:12px 22px;border:none;border-radius:30px;color:#fff}h1{font-size:50px}h1 span{color:#60a5fa}.box{background:#111;max-width:700px;margin:30px auto;padding:20px;border-radius:20px}textarea{width:100%;height:100px;background:#000;color:#fff;border:none;outline:none;font-size:17px}.pills button{background:#1a1a1a;color:#fff;border:1px solid #333;padding:8px 16px;border-radius:20px;margin:5px}.pills button.active{background:#2563eb}.gen{width:100%;padding:15px;background:#2563eb;border:none;border-radius:12px;color:#fff;font-size:20px;font-weight:800;margin-top:10px}</style>
+</head><body>
+<header><div class="logo">Ship <span>AI</span></div><button class="btn">Get Started</button></header>
+<h1>Type. Create. <span>Ship.</span></h1><p>Turn your words into cinematic videos in seconds</p>
+<div class="box"><textarea id="story" placeholder="Write your story script here..."></textarea>
+<div class="pills"><button onclick="setT(this,'15 Sec')" class="active">15 Sec</button><button onclick="setT(this,'30 Sec')">30 Sec</button><button onclick="setT(this,'2 Min')">2 Min</button></div>
+<button class="gen" onclick="gen()">Generate Video</button><div id="r" style="margin-top:15px;color:#60a5fa"></div></div>
+<script>let t="15 Sec";function setT(b,x){document.querySelectorAll('.pills button').forEach(e=>e.classList.remove('active'));b.classList.add('active');t=x}
+function gen(){let s=document.getElementById('story').value;if(!s){alert('Pehle kahani likho');return}document.getElementById('r').innerText="Video ban rahi hai... "+t+" wait karo...";}</script>
+</body></html>￼Enter
